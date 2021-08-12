@@ -1,4 +1,3 @@
-# nrm
 nrm(npm registry manager )是npm的镜像源管理工具，有时候国外资源太慢，使用这个就可以快速地在 npm 源间切换
 ```bash
 $ npm install -g nrm
